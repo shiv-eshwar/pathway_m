@@ -1,0 +1,10 @@
+pathway[xpack-llm]==0.15.0
+fastmcp==0.1.0
+streamlit==1.39.0
+pandas==2.2.3
+numpy==1.26.4
+plotly==5.24.1
+asyncio-mqtt==0.16.2
+aiofiles==24.1.0
+python-dotenv==1.0.1
+uvicorn==0.32.1

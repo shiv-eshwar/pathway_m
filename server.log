@@ -1,0 +1,25 @@
+/root/.venv/lib/python3.11/site-packages/fs/__init__.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  __import__("pkg_resources").declare_namespace(__name__)  # type: ignore
+Initializing Finance Ticks-to-Tactics MCP Server...
+Traceback (most recent call last):
+  File "/app/finance_mcp/pathway_mcp_server.py", line 300, in <module>
+    main()
+  File "/app/finance_mcp/pathway_mcp_server.py", line 282, in main
+    pathway_mcp_server = PathwayMcp(
+                         ^^^^^^^^^^^
+  File "<string>", line 8, in __init__
+  File "/root/.venv/lib/python3.11/site-packages/pathway/xpacks/llm/mcp_server.py", line 259, in __post_init__
+    server = McpServer.get(
+             ^^^^^^^^^^^^^^
+  File "/root/.venv/lib/python3.11/site-packages/pathway/xpacks/llm/mcp_server.py", line 174, in get
+    cls._instances[config.name] = cls(config)
+                                  ^^^^^^^^^^^
+  File "/root/.venv/lib/python3.11/site-packages/pathway/xpacks/llm/mcp_server.py", line 159, in __init__
+    _check_entitlements("xpack-llm-mcp")
+  File "/root/.venv/lib/python3.11/site-packages/pathway/internals/config.py", line 122, in _check_entitlements
+    return api.check_entitlements(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: one of the features you used ["XPACK-LLM-MCP"] requires upgrading your Pathway license.
+For more information and to obtain your license key, visit: https://pathway.com/get-license/
+/root/.venv/lib/python3.11/site-packages/pathway/internals/parse_graph.py:248: UserWarning: There are operators in the computation graph that haven't been used. Use pathway.run() (or similar) to run the computation involving these nodes.
+  warnings.warn(
